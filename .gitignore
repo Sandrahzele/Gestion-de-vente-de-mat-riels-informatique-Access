@@ -1,0 +1,13 @@
+
+# Fichiers temporaires Microsoft Access
+*.laccdb
+*.ldb
+
+# Fichiers temporaires Windows
+Thumbs.db
+desktop.ini
+
+# Fichiers temporaires et sauvegardes
+*.tmp
+*.bak
+*.old
